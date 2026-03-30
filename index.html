@@ -1,5 +1,1061 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head><meta charset="UTF-8"><meta http-equiv="refresh" content="0;url=service-page-v5.2.html"><title>Redirecting...</title></head>
-<body></body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企業代理店向け 保険業務DXサービス | justInCaseTechnologies</title>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#0d0d0d;--white:#ffffff;--gray-50:#f9f9f7;--gray-100:#f0efec;
+  --gray-200:#e4e2dc;--gray-400:#9e9c95;--gray-600:#5e5c56;--gray-800:#2c2b27;
+  --accent:#1a3a5c;--accent-mid:#2d6aa0;--accent-light:#e8eef5;
+  --green:#1a5c3a;--green-light:#e8f5ee;--border:#e4e2dc;
+  --ai:#5b21b6;--ai-light:#ede9fe;
+  --serif:'Noto Serif JP',serif;--sans:'Noto Sans JP',sans-serif;
+  --max-w:1080px;--section-py:100px;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--black);background:var(--white);font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);height:64px;display:flex;align-items:center;padding:0 48px;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.nav-wm{font-size:14px;font-weight:700;color:var(--black)}
+.nav-tag{font-size:11px;color:var(--accent);background:var(--accent-light);padding:3px 10px;border-radius:2px;font-weight:500;letter-spacing:.04em}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:13px;color:var(--gray-600);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--black)}
+.nav-cta{background:var(--black);color:var(--white);font-size:12px;font-weight:500;letter-spacing:.06em;padding:10px 22px;border-radius:2px;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--accent)}
+
+/* HERO */
+.hero-wrap{padding-top:64px;display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+/* Dark split hero */
+.hero-wrap.hero-simple{display:flex;align-items:stretch;min-height:auto;background:linear-gradient(150deg,#0c1f35 0%,#1a3a5c 55%,#1e4870 100%);position:relative;overflow:hidden}
+.hero-wrap.hero-simple::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+/* 2-column inner */
+.hero-inner{display:flex;align-items:center;max-width:1080px;margin:0 auto;padding:100px 48px 96px;width:100%;gap:64px;position:relative;z-index:1}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:80px 60px 80px 10vw;background:var(--white)}
+.hero-simple .hero-left{flex:1;background:transparent;padding:0}
+.hero-right{position:relative;overflow:hidden;background:#131c28}
+.hero-right::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:44px 44px}
+.hero-right-inner{position:relative;z-index:2;padding:72px 44px;height:100%;display:flex;flex-direction:column;justify-content:center;gap:18px}
+/* Eyebrow (dark) */
+.hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:.14em;color:var(--accent-mid);margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.hero-eyebrow::before{content:'';display:inline-block;width:24px;height:1px;background:var(--accent-mid)}
+.hero-eyebrow-dark{font-size:11px;font-weight:500;letter-spacing:.1em;color:rgba(255,255,255,.65);margin-bottom:26px;display:flex;align-items:center;gap:12px}
+.eyebrow-badge{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);border-radius:100px;padding:4px 14px;font-size:11px;color:rgba(255,255,255,.85);letter-spacing:.08em;white-space:nowrap}
+/* H1 (dark) */
+.hero-h1{font-family:var(--serif);font-size:clamp(28px,3vw,44px);font-weight:600;line-height:1.6;letter-spacing:.02em;color:var(--black);margin-bottom:22px}
+.hero-h1 strong{color:var(--accent)}
+.hero-h1-dark{font-family:var(--serif);font-size:clamp(30px,3.5vw,52px);font-weight:600;line-height:1.5;letter-spacing:.02em;margin-bottom:24px}
+.hero-h1-pain{display:block;color:rgba(255,255,255,.45);font-weight:400}
+.hero-h1-solve{display:block;color:#ffffff}
+/* Lead (dark) */
+.hero-lead{font-size:15px;color:var(--gray-600);line-height:1.9;max-width:400px;margin-bottom:36px}
+.hero-lead-dark{font-size:15px;color:rgba(255,255,255,.68);line-height:1.9;max-width:460px;margin-bottom:40px}
+/* Buttons */
+.hero-actions{display:flex;gap:14px;align-items:center}
+.btn-primary{background:var(--black);color:var(--white);font-size:13px;font-weight:500;letter-spacing:.05em;padding:14px 26px;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .2s}
+.btn-primary:hover{background:var(--accent)}
+.btn-primary-dark{background:#ffffff;color:#1a3a5c;font-size:13px;font-weight:600;letter-spacing:.05em;padding:14px 28px;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:opacity .2s}
+.btn-primary-dark:hover{opacity:.88}
+.btn-text{font-size:13px;color:var(--gray-600);text-decoration:none;border-bottom:1px solid var(--gray-300);padding-bottom:1px}
+.btn-text:hover{color:var(--black)}
+.btn-text-dark{font-size:13px;color:rgba(255,255,255,.55);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px;transition:color .2s}
+.btn-text-dark:hover{color:rgba(255,255,255,.9)}
+/* Right visual: flow cards */
+.hero-visual{flex:0 0 340px;display:flex;flex-direction:column;gap:0}
+.hero-flow-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:18px 20px;display:flex;align-items:center;gap:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero-flow-connector{width:1px;height:16px;background:rgba(255,255,255,.12);margin-left:37px}
+.hero-flow-icon{width:36px;height:36px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.fic-recv{background:rgba(96,165,250,.2)}
+.fic-proc{background:rgba(251,191,36,.18)}
+.fic-done{background:rgba(74,222,128,.18)}
+.hero-flow-text{flex:1;min-width:0}
+.hero-flow-label{font-size:13px;font-weight:600;color:rgba(255,255,255,.88);margin-bottom:3px}
+.hero-flow-sub{font-size:11px;color:rgba(255,255,255,.4);line-height:1.4}
+.hero-flow-badge{flex-shrink:0;font-size:10px;font-weight:500;padding:3px 9px;border-radius:100px;white-space:nowrap}
+.fib-recv{background:rgba(96,165,250,.18);color:#93c5fd;border:1px solid rgba(96,165,250,.25)}
+.fib-proc{background:rgba(251,191,36,.18);color:#fcd34d;border:1px solid rgba(251,191,36,.25)}
+.fib-done{background:rgba(74,222,128,.18);color:#6ee7b7;border:1px solid rgba(74,222,128,.25)}
+.hero-visual-cap{font-size:10px;color:rgba(255,255,255,.3);letter-spacing:.06em;text-align:center;margin-top:18px}
+
+/* cockpit */
+.cockpit{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;overflow:hidden}
+.cockpit-bar{background:rgba(0,0,0,.4);padding:11px 18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.07)}
+.cockpit-bar-ttl{font-size:10px;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.45);text-transform:uppercase}
+.cockpit-bar-live{display:flex;align-items:center;gap:6px;font-size:10px;color:#4ade80;letter-spacing:.05em}
+.live-dot{width:6px;height:6px;border-radius:50%;background:#4ade80;animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.cockpit-row{display:grid;grid-template-columns:90px 1fr 76px;gap:12px;align-items:center;padding:11px 18px;border-bottom:1px solid rgba(255,255,255,.06)}
+.cockpit-row:last-child{border-bottom:none}
+.spill{font-size:10px;font-weight:500;letter-spacing:.03em;padding:3px 8px;border-radius:2px;text-align:center;white-space:nowrap}
+.s-done{background:rgba(74,222,128,.15);color:#4ade80;border:1px solid rgba(74,222,128,.28)}
+.s-rev{background:rgba(96,165,250,.15);color:#60a5fa;border:1px solid rgba(96,165,250,.28)}
+.s-wait{background:rgba(251,191,36,.15);color:#fbbf24;border:1px solid rgba(251,191,36,.28)}
+.s-alert{background:rgba(248,113,113,.15);color:#f87171;border:1px solid rgba(248,113,113,.28)}
+.ctask{font-size:12px;color:rgba(255,255,255,.75);line-height:1.4}
+.ctask span{font-size:10px;color:rgba(255,255,255,.3);display:block;margin-top:2px}
+.cmeta{font-size:10px;color:rgba(255,255,255,.3);text-align:right;line-height:1.5}
+.cockpit-foot{padding:12px 18px;background:rgba(0,0,0,.3);display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.06)}
+.cstat{font-size:10px;color:rgba(255,255,255,.38)}
+.cstat strong{color:rgba(255,255,255,.68);font-size:12px}
+.client-strip{display:flex;gap:8px;flex-wrap:wrap}
+.ctag{font-size:10px;color:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.1);padding:4px 10px;border-radius:2px;letter-spacing:.03em}
+.hero-cap{font-size:10px;color:rgba(255,255,255,.28);letter-spacing:.04em;line-height:1.6}
+
+/* SECTIONS */
+.sw{padding:var(--section-py) 48px}
+.si{max-width:var(--max-w);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gray-400);text-transform:uppercase;margin-bottom:16px}
+h2.stitle{font-family:var(--serif);font-size:clamp(24px,2.8vw,36px);font-weight:600;line-height:1.5;letter-spacing:.02em;color:var(--black);margin-bottom:16px}
+.slead{font-size:16px;color:var(--gray-600);line-height:1.9;max-width:560px}
+.svc-hdr>div:last-child,.ba-hdr>div:last-child,.why-hdr>div:last-child,.sec-hdr>div:last-child,.cl-hdr>div:last-child,.price-hdr>div:last-child,.ai-svc-hdr>div:last-child{padding-top:34px}
+
+/* PAIN */
+.pain-bg{background:var(--gray-50)}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-top:56px}
+.pc{background:var(--white);padding:38px 34px;transition:background .2s}
+.pc:hover{background:var(--gray-50)}
+.pc-icon{width:34px;height:34px;margin-bottom:18px;border:1px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center}
+.pi-svg{width:17px;height:17px;stroke:var(--accent);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pc-title{font-size:16px;font-weight:700;margin-bottom:10px}
+.pc-body{font-size:14px;color:var(--gray-600);line-height:1.85}
+.pain-bar{margin-top:48px;padding:32px 40px;background:var(--black);border-radius:4px;display:flex;align-items:center;justify-content:space-between}
+.pain-bar-txt{font-family:var(--serif);font-size:clamp(18px,2vw,26px);font-weight:600;color:var(--white)}
+.pain-bar-sub{font-size:13px;color:rgba(255,255,255,.45);margin-top:4px}
+.pain-bar-btn{background:var(--white);color:var(--black);font-size:13px;font-weight:700;letter-spacing:.05em;padding:13px 26px;border-radius:2px;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background .2s,color .2s}
+.pain-bar-btn:hover{background:var(--accent-light);color:var(--accent)}
+
+/* SOLUTIONS */
+.sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.sol-card{border:1px solid var(--border);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.sol-head{padding:30px 34px 22px;border-bottom:1px solid var(--border)}
+.sol-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:2px;margin-bottom:14px}
+.st-bpo{background:var(--accent-light);color:var(--accent)}
+.st-saas{background:var(--green-light);color:var(--green)}
+.st-ai{background:var(--ai-light);color:var(--ai)}
+.chk-ai{stroke:var(--ai)}
+.sol-title{font-size:20px;font-weight:700;margin-bottom:10px;line-height:1.4}
+.sol-desc{font-size:14px;color:var(--gray-600);line-height:1.8}
+.sol-body{padding:26px 34px;flex:1}
+.sol-list{list-style:none}
+.sol-list li{font-size:14px;color:var(--gray-800);padding:9px 0;border-bottom:1px solid var(--gray-100);display:flex;align-items:flex-start;gap:10px;line-height:1.5}
+.sol-list li:last-child{border-bottom:none}
+.chk{width:16px;height:16px;flex-shrink:0;margin-top:1px;stroke:var(--accent-mid);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chk-g{stroke:var(--green)}
+.sol-foot{padding:18px 34px;background:var(--gray-50);border-top:1px solid var(--border)}
+.sol-foot a{font-size:13px;color:var(--accent);text-decoration:none;font-weight:500}
+.sol-foot a:hover{text-decoration:underline}
+.sol-featured{border-color:var(--accent)}
+.sol-featured .sol-head{background:var(--accent-light)}
+
+/* SERVICES */
+.svc-bg{background:var(--gray-50)}
+.svc-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:48px}
+.tab-nav{display:flex;border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-bottom:28px;background:var(--white)}
+.tab-btn{flex:1;padding:11px 6px;font-size:12px;font-weight:500;letter-spacing:.04em;border:none;cursor:pointer;background:transparent;color:var(--gray-600);border-right:1px solid var(--border);transition:all .2s;font-family:var(--sans)}
+.tab-btn:last-child{border-right:none}
+.tab-btn.active{background:var(--black);color:var(--white)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.svc-list{list-style:none}
+.svc-list li{padding:13px 0;border-bottom:1px solid var(--gray-100);font-size:14px;color:var(--gray-800);display:flex;align-items:center;gap:12px;line-height:1.5}
+.svc-list li::before{content:'';width:3px;height:3px;background:var(--accent-mid);border-radius:50%;flex-shrink:0}
+.svc-note{margin-top:24px;padding:16px 20px;background:var(--white);border:1px solid var(--border);border-left:3px solid var(--accent-mid);font-size:14px;color:var(--gray-600);line-height:1.7}
+
+/* B/A */
+.ba-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:56px}
+.ba-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.ba-tbl th{padding:14px 24px;text-align:left;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid var(--border)}
+.th-item{color:var(--gray-400);width:18%}
+.th-bef{color:var(--gray-600);width:41%}
+.th-aft{color:var(--accent);background:var(--accent-light);width:41%}
+.ba-tbl td{padding:16px 24px;border-bottom:1px solid var(--gray-100);vertical-align:top;line-height:1.6}
+.td-item{font-weight:500;font-size:14px;color:var(--gray-800)}
+.td-aft{background:var(--accent-light);color:var(--accent);font-weight:500}
+.ba-tbl tr:last-child td{border-bottom:none}
+.est-note{margin-top:48px;padding:30px 36px;border:1px solid var(--border);border-radius:4px;background:var(--white);display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.est-note p{font-size:15px;color:var(--gray-800);line-height:1.8}
+.est-note p strong{color:var(--black);font-weight:700}
+.est-note small{font-size:12px;color:var(--gray-400);display:block;margin-top:4px}
+
+/* WHY */
+.why-bg{background:var(--gray-50)}
+.why-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-bottom:56px;align-items:start}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-card{background:var(--white);padding:34px 26px;border:1px solid var(--border);border-radius:4px;position:relative}
+.why-n{font-family:var(--serif);font-size:56px;font-weight:600;color:var(--gray-100);line-height:1;position:absolute;top:18px;right:18px}
+.why-t{font-size:15px;font-weight:700;margin-bottom:12px;line-height:1.4}
+.why-b{font-size:14px;color:var(--gray-600);line-height:1.85}
+.tech-note{margin-top:32px;padding:26px 30px;border:1px solid var(--border);border-left:3px solid var(--accent);background:var(--white)}
+.tech-note p{font-size:14px;color:var(--gray-600);line-height:1.85}
+.tech-note strong{color:var(--black);font-weight:500}
+
+/* SECURITY */
+.sec-bg{background:var(--black);color:var(--white)}
+.sec-bg .eyebrow{color:rgba(255,255,255,.35)}
+.sec-bg h2.stitle{color:var(--white)}
+.sec-bg .slead{color:rgba(255,255,255,.55)}
+.sec-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:56px}
+.sec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);border-radius:4px;overflow:hidden}
+.sec-card{padding:44px 38px;background:rgba(255,255,255,.02);transition:background .2s}
+.sec-card:hover{background:rgba(255,255,255,.05)}
+.sec-ci{width:64px;height:64px;margin-bottom:24px;border:1px solid rgba(255,255,255,.15);border-radius:8px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.04)}
+.sec-svg{width:30px;height:30px;stroke:rgba(255,255,255,.75);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sec-t{font-size:16px;font-weight:700;color:var(--white);margin-bottom:10px}
+.sec-b{font-size:14px;color:rgba(255,255,255,.52);line-height:1.85}
+
+/* CLIENTS */
+.cl-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:48px}
+.logo-strip{display:flex;gap:20px 28px;flex-wrap:wrap;align-items:center;justify-content:center;padding:36px 40px;border:1px solid var(--border);border-radius:4px;background:var(--white);margin-bottom:28px}
+.logo-strip img{width:110px;height:34px;object-fit:contain}
+.logo-note{font-size:12px;color:var(--gray-400);width:100%;margin-top:16px;text-align:center}
+.case-card{padding:34px;border:1px solid var(--border);border-radius:4px;background:var(--white)}
+.case-lbl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-400);margin-bottom:16px}
+.case-q{font-size:15px;line-height:1.9;color:var(--gray-800);border-left:3px solid var(--accent-mid);padding-left:22px;margin-bottom:14px;font-style:italic}
+.case-cr{font-size:12px;color:var(--gray-400)}
+
+/* PRICE */
+.price-bg{background:var(--gray-50)}
+.price-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:48px}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.pcard{background:var(--white);padding:36px 30px}
+.pcard.feat{background:var(--accent)}
+.pcard:nth-child(1) .ptier{color:var(--accent-mid)}.pcard:nth-child(1) .pamount{color:var(--accent)}.pcard:nth-child(1) .pchk{stroke:var(--accent-mid)}
+.pcard:nth-child(2) .ptier{color:var(--accent)}.pcard:nth-child(2) .pamount{color:var(--accent)}.pcard:nth-child(2) .pchk{stroke:var(--accent)}
+.pcard:nth-child(3) .ptier{color:var(--ai)}.pcard:nth-child(3) .pamount{color:var(--ai)}.pcard:nth-child(3) .pchk{stroke:var(--ai)}
+.ptier{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray-400);margin-bottom:10px}
+.pcard.feat .ptier{color:rgba(255,255,255,.5)}
+.pname{font-size:22px;font-weight:700;color:var(--black);margin-bottom:8px}
+.pcard.feat .pname{color:var(--white)}
+.pvol{font-size:14px;color:var(--gray-600);margin-bottom:26px;padding-bottom:22px;border-bottom:1px solid var(--border)}
+.pcard.feat .pvol{color:rgba(255,255,255,.6);border-bottom-color:rgba(255,255,255,.14)}
+.pamount{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--black);margin-bottom:10px}
+.pcard.feat .pamount{color:var(--white)}
+.punit{font-size:13px;color:var(--gray-400);margin-bottom:26px}
+.pcard.feat .punit{color:rgba(255,255,255,.48)}
+.pfeats{list-style:none}
+.pfeats li{font-size:14px;color:var(--gray-600);padding:9px 0;border-bottom:1px solid var(--gray-100);display:flex;gap:8px;align-items:flex-start;line-height:1.5}
+.pfeats li:last-child{border-bottom:none}
+.pcard.feat .pfeats li{color:rgba(255,255,255,.72);border-bottom-color:rgba(255,255,255,.1)}
+.pchk{width:14px;height:14px;flex-shrink:0;margin-top:1px;stroke:var(--accent-mid);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pcard.feat .pchk{stroke:rgba(255,255,255,.68)}
+.price-cta{margin-top:32px;background:var(--black);border-radius:4px;padding:32px 40px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.price-cta-ttl{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--white);margin-bottom:8px}
+.price-cta-desc{font-size:14px;color:rgba(255,255,255,.55);line-height:1.8;max-width:500px}
+.price-cta-btn{white-space:nowrap;flex-shrink:0;background:var(--white);color:var(--black);font-size:14px;font-weight:700;letter-spacing:.04em;padding:13px 26px;border-radius:2px;text-decoration:none;transition:opacity .2s}
+.price-cta-btn:hover{opacity:.88}
+@media(max-width:960px){.price-cta{flex-direction:column;gap:20px;padding:28px 24px}}
+/* AI TREE DIAGRAM */
+.ai-tree-wrap{margin-top:40px;background:var(--white);border:1px solid var(--border);border-radius:8px;padding:32px 24px}
+@media(max-width:960px){.ai-tree-wrap{padding:20px 12px}}
+
+/* JOINSURE CALLOUT */
+.joinsure-callout{display:flex;align-items:center;justify-content:space-between;gap:40px;border:1px solid var(--border);border-radius:4px;padding:28px 36px;background:var(--white);margin:0 0 -1px}
+.joinsure-callout-left{flex:1}
+.joinsure-callout-desc{font-size:13px;color:var(--gray-600);line-height:1.8;max-width:560px}
+.joinsure-callout-btn{white-space:nowrap;font-size:13px;font-weight:600;color:var(--green);border:1px solid var(--green);padding:10px 22px;border-radius:2px;text-decoration:none;transition:background .2s,color .2s;flex-shrink:0}
+.joinsure-callout-btn:hover{background:var(--green);color:var(--white)}
+@media(max-width:960px){.joinsure-callout{flex-direction:column;gap:18px;align-items:flex-start}}
+
+/* AI SERVICE SECTION */
+.ai-svc-bg{background:#f5f3ff}
+.ai-svc-hdr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-bottom:48px}
+.ai-badge{display:inline-flex;align-items:center;gap:8px;background:var(--ai-light);color:var(--ai);font-size:11px;font-weight:700;letter-spacing:.1em;padding:5px 16px;border-radius:100px;margin-bottom:20px}
+.ai-feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.ai-feat-card{background:var(--white);border:1px solid rgba(91,33,182,.12);border-radius:4px;padding:24px 26px}
+.ai-feat-icon{width:32px;height:32px;background:var(--ai-light);border-radius:6px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ai-feat-icon svg{width:16px;height:16px;stroke:var(--ai);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ai-feat-t{font-size:14px;font-weight:700;color:var(--black);margin-bottom:6px;line-height:1.4}
+.ai-feat-b{font-size:13px;color:var(--gray-600);line-height:1.8}
+.ai-note{margin-top:28px;padding:18px 22px;border:1px solid rgba(91,33,182,.15);border-left:3px solid var(--ai);background:var(--white);font-size:13px;color:var(--gray-600);line-height:1.8}
+.ai-demo-placeholder{margin-top:40px;border:2px dashed rgba(91,33,182,.18);border-radius:8px;padding:56px 48px;text-align:center;color:rgba(91,33,182,.35);font-size:13px;line-height:1.8}
+/* AI PRICE ROW */
+.ai-price-row{margin-top:24px;border:1px solid rgba(91,33,182,.2);border-radius:4px;background:var(--white);padding:28px 32px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.ai-price-tag{display:inline-block;background:var(--ai-light);color:var(--ai);font-size:10px;font-weight:700;letter-spacing:.1em;padding:3px 10px;border-radius:2px;margin-bottom:10px}
+.ai-price-name{font-size:18px;font-weight:700;color:var(--black);margin-bottom:4px}
+.ai-price-desc{font-size:13px;color:var(--gray-600)}
+.ai-price-amount{text-align:right;white-space:nowrap}
+.ai-price-val{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ai)}
+.ai-price-unit{font-size:12px;color:var(--gray-400);margin-top:4px}
+@media(max-width:960px){
+  .ai-svc-hdr{grid-template-columns:1fr;gap:28px}
+  .ai-price-row{grid-template-columns:1fr;gap:16px}
+  .ai-price-amount{text-align:left}
+}
+
+/* FAQ */
+.faq-list{margin-top:56px;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);font-size:15px;font-weight:500;color:var(--black);transition:background .15s;gap:20px}
+.faq-q:hover{background:var(--gray-50)}
+.faq-q.open{background:var(--gray-50)}
+.faq-icon{width:20px;height:20px;flex-shrink:0;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--gray-400);transition:transform .2s}
+.faq-q.open .faq-icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 28px 22px;font-size:14px;color:var(--gray-600);line-height:1.9}
+.faq-a.open{display:block}
+
+/* CTA */
+.final-wrap{background:var(--accent);color:var(--white);text-align:center;padding:100px 48px}
+.final-wrap h2.stitle{color:var(--white);max-width:600px;margin:0 auto 14px}
+.final-lead{font-size:15px;color:rgba(255,255,255,.7);max-width:520px;margin:0 auto 46px;line-height:1.9}
+.final-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-white{background:var(--white);color:var(--accent);font-size:14px;font-weight:700;letter-spacing:.04em;padding:15px 34px;border-radius:2px;text-decoration:none;transition:opacity .2s;display:inline-block}
+.btn-white:hover{opacity:.9}
+.final-reassure{display:flex;gap:26px;justify-content:center;margin-top:38px;flex-wrap:wrap}
+.ri{font-size:12px;color:rgba(255,255,255,.52);display:flex;align-items:center;gap:6px}
+.ri-chk{width:14px;height:14px;stroke:rgba(255,255,255,.58);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:52px 48px 34px}
+.fi{max-width:var(--max-w);margin:0 auto}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:64px;margin-bottom:40px}
+.fb-name{font-size:15px;font-weight:700;color:var(--black);margin-bottom:12px}
+.fb-desc{font-size:13px;color:var(--gray-600);line-height:1.8;max-width:300px}
+.fc-ttl{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--black);margin-bottom:16px}
+.fl{list-style:none}
+.fl li{margin-bottom:10px}
+.fl a{font-size:13px;color:var(--gray-600);text-decoration:none;transition:color .2s}
+.fl a:hover{color:var(--black)}
+.fb-btm{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center}
+.fb-copy{font-size:12px;color:var(--gray-400)}
+.fb-legal{display:flex;gap:20px}
+.fb-legal a{font-size:12px;color:var(--gray-400);text-decoration:none}
+.fb-legal a:hover{color:var(--gray-600)}
+
+/* ANIM */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fu{opacity:0;animation:fadeUp .7s ease forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.36s}.d4{animation-delay:.5s}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  :root{--section-py:64px}
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  .hero-wrap{grid-template-columns:1fr}
+  .hero-inner{flex-direction:column;padding:80px 24px 64px;gap:0}
+  .hero-visual{display:none}
+  .hero-wrap.hero-simple .hero-left{padding:80px 20px 64px}
+  .hero-left{padding:96px 24px 48px}
+  .hero-right{min-height:380px}
+  .hero-right-inner{padding:36px 22px}
+  .pain-grid,.sol-grid,.sec-grid{grid-template-columns:1fr}
+  .svc-hdr,.ba-hdr,.why-hdr,.sec-hdr,.cl-hdr,.price-hdr{grid-template-columns:1fr;gap:28px}
+  .svc-hdr>div:last-child,.ba-hdr>div:last-child,.why-hdr>div:last-child,.sec-hdr>div:last-child,.cl-hdr>div:last-child,.price-hdr>div:last-child,.ai-svc-hdr>div:last-child{padding-top:0}
+  .why-grid,.price-grid{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr;gap:28px}
+  .sw,.final-wrap,footer{padding-left:20px;padding-right:20px}
+  .pain-bar{flex-direction:column;gap:18px;text-align:center}
+  .est-note{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="https://justincase-tech.com/" class="nav-brand">
+    <div class="nav-wm">justInCaseTechnologies</div>
+    <div class="nav-tag">企業代理店向けサービス</div>
+  </a>
+  <div class="nav-links">
+    <a href="#pain">課題</a>
+    <a href="#services">対応業務</a>
+    <a href="#ai-service">AI自社導入</a>
+    <a href="#price">料金</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://justincase-tech.com/" style="color:var(--gray-400)">← 会社情報へ</a>
+  </div>
+  <a href="#contact" class="nav-cta">無料業務診断を申し込む</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero-wrap hero-simple">
+  <div class="hero-inner">
+
+    <!-- Left: Text -->
+    <div class="hero-left">
+      <p class="hero-eyebrow-dark fu d1">
+        <span class="eyebrow-badge">AI×専門チームによる保険BPO</span>
+        企業代理店向け業務DXサービス
+      </p>
+      <h1 class="hero-h1-dark fu d2">
+        <span class="hero-h1-pain">担当者に頼りすぎていませんか？</span>
+        <strong class="hero-h1-solve">保険業務、丸ごと<br>任せてください。</strong>
+      </h1>
+      <p class="hero-lead-dark fu d3">申込受付から顧客対応まで、バックオフィス業務をまるごと引き受けます。弊社の業務処理基盤はAIで動いており、担当者が休暇中でも繁忙期でも業務は止まりません。</p>
+      <div class="hero-actions fu d4">
+        <a href="#contact" class="btn-primary-dark">無料業務診断を申し込む →</a>
+        <a href="#pain" class="btn-text-dark">課題を確認する</a>
+      </div>
+    </div>
+
+    <!-- Right: Workflow visual mock -->
+    <div class="hero-visual fu d3">
+      <div class="hero-flow-card">
+        <div class="hero-flow-icon fic-recv">
+          <svg width="18" height="18" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <div class="hero-flow-text">
+          <div class="hero-flow-label">申込受付</div>
+          <div class="hero-flow-sub">保険申込・見積依頼など</div>
+        </div>
+        <span class="hero-flow-badge fib-recv">当日起票</span>
+      </div>
+      <div class="hero-flow-connector"></div>
+      <div class="hero-flow-card">
+        <div class="hero-flow-icon fic-proc">
+          <svg width="18" height="18" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </div>
+        <div class="hero-flow-text">
+          <div class="hero-flow-label">処理・チェック</div>
+          <div class="hero-flow-sub">システム＋スタッフ二重確認</div>
+        </div>
+        <span class="hero-flow-badge fib-proc">進行中</span>
+      </div>
+      <div class="hero-flow-connector"></div>
+      <div class="hero-flow-card">
+        <div class="hero-flow-icon fic-done">
+          <svg width="18" height="18" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="hero-flow-text">
+          <div class="hero-flow-label">納品・完了</div>
+          <div class="hero-flow-sub">書類・報告書をご担当者へ</div>
+        </div>
+        <span class="hero-flow-badge fib-done">完了</span>
+      </div>
+      <p class="hero-visual-cap">365日 ／ 休日・夜間も処理継続</p>
+    </div>
+
+  </div>
+</div>
+<!-- PAIN (ペイン → 課題提起) -->
+<div class="pain-bg" id="pain"><div class="sw"><div class="si">
+  <p class="eyebrow">課題</p>
+  <h2 class="stitle">企業代理店が抱える<br>業務課題</h2>
+  <div class="pain-grid">
+    <div class="pc">
+      <div class="pc-icon"><svg class="pi-svg" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8L6 7h12z"/></svg></div>
+      <div class="pc-title">担当者の業務負荷が限界</div>
+      <p class="pc-body">更改期・年末は残業続き。保険事務だけで1日が終わり、本来の顧客対応や戦略業務に時間が割けない。</p>
+    </div>
+    <div class="pc">
+      <div class="pc-icon"><svg class="pi-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+      <div class="pc-title">ミス・抜け漏れへの不安</div>
+      <p class="pc-body">保険料見積もりのためのヒアリング漏れ、異動処理の遅れ——コンプライアンスリスクが常に頭から離れない状態が続く。</p>
+    </div>
+    <div class="pc">
+      <div class="pc-icon"><svg class="pi-svg" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div class="pc-title">人材確保・属人化リスク</div>
+      <p class="pc-body">保険業務の専門知識を持つ人材は採用しにくく、担当者が退職すると業務が止まるリスクを常に抱えている。</p>
+    </div>
+    <div class="pc">
+      <div class="pc-icon"><svg class="pi-svg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <div class="pc-title">コスト削減圧力と業務量増加</div>
+      <p class="pc-body">親会社からコスト削減を求められているにもかかわらず、契約件数は増え続ける。有効な打ち手が見つからない。</p>
+    </div>
+  </div>
+  <div class="pain-bar">
+    <div>
+      <div class="pain-bar-txt">すべてお任せください。解決します。</div>
+      <div class="pain-bar-sub">企業代理店の保険バックオフィスをまるごとお任せください。</div>
+    </div>
+    <a href="#contact" class="pain-bar-btn">無料診断を受ける →</a>
+  </div>
+</div></div></div>
+
+<!-- OPERATIONS DASHBOARD (課題の直後に「こう解決する」のビジュアルとして配置) -->
+<div class="sw" style="padding-top:72px;padding-bottom:72px;background:var(--black)">
+  <div class="si">
+    <p class="eyebrow" style="color:rgba(255,255,255,.35)">AIと専門チームで、こう処理する</p>
+    <h2 class="stitle" style="color:var(--white)">複数の企業代理店の業務を<br>弊社が一括処理しています</h2>
+    <p style="color:rgba(255,255,255,.55);font-size:15px;line-height:1.9;max-width:540px;margin-bottom:36px">御社専用のツールを渡すのではなく、弊社のAI処理基盤と専門スタッフが業務を回し、処理結果をお返しします。以下は弊社が実際に運用している業務処理基盤です。</p>
+    <div style="margin-bottom:24px;display:flex;flex-wrap:wrap;gap:8px">
+      <span class="ctag">代理店 A（製造業系）</span>
+      <span class="ctag">代理店 B（金融系）</span>
+      <span class="ctag">代理店 C（エネルギー系）</span>
+      <span class="ctag">代理店 D（流通系）</span>
+      <span class="ctag">+ 他多数</span>
+    </div>
+    <div class="cockpit">
+      <div class="cockpit-bar">
+        <span class="cockpit-bar-ttl">業務処理コックピット — 本日の処理状況</span>
+        <span class="cockpit-bar-live"><span class="live-dot"></span>LIVE</span>
+      </div>
+      <div class="cockpit-row">
+        <span class="spill s-done">処理完了</span>
+        <div class="ctask">新契約 申込書 #4821<span>代理店 A · 告知確認済み · 書類発行待ち</span></div>
+        <div class="cmeta">14:23<br>翌日発行</div>
+      </div>
+      <div class="cockpit-row">
+        <span class="spill s-rev">要確認</span>
+        <div class="ctask">告知内容に不備 — 追加確認中<span>代理店 B · 信頼度スコア 72% · 担当確認中</span></div>
+        <div class="cmeta">14:15<br>SLA 2h</div>
+      </div>
+      <div class="cockpit-row">
+        <span class="spill s-wait">承認待ち</span>
+        <div class="ctask">更改バッチ 4月分 計43件<span>代理店 C · 自動処理完了 · 最終承認待ち</span></div>
+        <div class="cmeta">13:58<br>43件</div>
+      </div>
+      <div class="cockpit-row">
+        <span class="spill s-done">処理完了</span>
+        <div class="ctask">住所変更 契約 #2034-8812<span>代理店 D · 保険会社連携済み · 記録完了</span></div>
+        <div class="cmeta">13:55<br>完了</div>
+      </div>
+      <div class="cockpit-row">
+        <span class="spill s-alert">例外案件</span>
+        <div class="ctask">保険会社ルール変更への対応<span>代理店 A · 担当者確認中 · 監査ログ記録済み</span></div>
+        <div class="cmeta">13:40<br>対応中</div>
+      </div>
+      <div class="cockpit-foot">
+        <div class="cstat">本日の完了率<br><strong>94.2%（127件）</strong></div>
+        <div class="cstat">対応中代理店数<br><strong>本日 8社</strong></div>
+        <div class="cstat">平均処理時間<br><strong>翌営業日以内</strong></div>
+      </div>
+    </div>
+    <p style="margin-top:14px;font-size:12px;color:rgba(255,255,255,.35)">弊社が実際に運用している業務処理基盤の画面です。</p>
+  </div>
+</div>
+
+<!-- B/A -->
+<div class="sw" id="results"><div class="si">
+  <div class="ba-hdr">
+    <div>
+      <p class="eyebrow">導入後の変化</p>
+      <h2 class="stitle">業務品質は維持し、<br>担当者の業務負荷は<br>少なくなります。</h2>
+    </div>
+    <div>
+      <p class="slead">ご利用後も業務の主体はお客様のまま。弊社は処理の実行と品質管理を担い、御社担当者は顧客対応や戦略業務に集中できる環境を作ります。</p>
+    </div>
+  </div>
+  <div style="overflow-x:auto">
+    <table class="ba-tbl">
+      <thead><tr>
+        <th class="th-item">業務</th>
+        <th class="th-bef">導入前（現状）</th>
+        <th class="th-aft">導入後（委託後）</th>
+      </tr></thead>
+      <tbody>
+        <tr><td class="td-item">見積書・請求書作成</td><td style="color:var(--gray-600)">それぞれ担当者が手作業で作成、2〜3営業日</td><td class="td-aft">それぞれ翌営業日処理完了を目標</td></tr>
+        <tr><td class="td-item">更改対応</td><td style="color:var(--gray-600)">繁忙期に残業多発。ミスも増える</td><td class="td-aft">業務量変動に柔軟対応。品質は維持</td></tr>
+        <tr><td class="td-item">問い合わせ</td><td style="color:var(--gray-600)">担当者のみ対応。休暇中は止まる</td><td class="td-aft">平日9〜18時、安定対応</td></tr>
+        <tr><td class="td-item">品質管理</td><td style="color:var(--gray-600)">担当者個人のスキルに依存。属人的</td><td class="td-aft">システム＋専門スタッフの二重確認</td></tr>
+        <tr><td class="td-item">コスト</td><td style="color:var(--gray-600)">担当者の人件費＋採用・教育コスト</td><td class="td-aft">初期費用ゼロ、月額固定で管理容易</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="est-note">
+    <div>
+      <p><strong>処理スピードとコスト削減の想定効果は、無料業務診断にてご提示します。</strong></p>
+      <small>業務内容・処理件数・現在の体制によって改善幅は異なります。まずはヒアリングで現状を把握し、導入後の想定効果をお伝えします。</small>
+    </div>
+    <a href="#contact" class="btn-primary" style="white-space:nowrap">診断を受ける →</a>
+  </div>
+</div></div>
+
+<!-- SERVICES -->
+<div class="svc-bg"><div class="sw" id="services"><div class="si">
+  <div class="svc-hdr">
+    <div>
+      <p class="eyebrow">対応業務</p>
+      <h2 class="stitle">申込受付から<br>顧客対応まで<br>一括でお任せ</h2>
+    </div>
+    <div>
+      <p class="slead">企業代理店が日々対応している保険バックオフィス業務を、業務ごとに、あるいはまとめてご依頼いただけます。まずはヒアリングで最適な範囲をご提案します。</p>
+      <div class="svc-note" style="margin-top:24px">対応できるか不明な業務は、まずご相談ください。業務内容を確認した上でお見積りいたします。</div>
+    </div>
+  </div>
+  <div class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(this,'tn')">新契約</button>
+    <button class="tab-btn" onclick="switchTab(this,'tc')">異動・変更</button>
+    <button class="tab-btn" onclick="switchTab(this,'tr')">更改・継続</button>
+    <button class="tab-btn" onclick="switchTab(this,'tcs')">顧客対応</button>
+    <button class="tab-btn" onclick="switchTab(this,'tm')">管理・レポート</button>
+  </div>
+  <div id="tn" class="tab-content active"><ul class="svc-list">
+    <li>申込内容の確認・データ入力</li>
+    <li>告知受付・内容チェック</li>
+    <li>見積書作成、請求書作成・発行</li>
+    <li>保険会社への申込手続き代行</li>
+    <li>不備確認・修正依頼の連絡</li>
+  </ul></div>
+  <div id="tc" class="tab-content"><ul class="svc-list">
+    <li>契約内容の変更手続き</li>
+    <li>住所・名義変更対応</li>
+    <li>受取人変更手続き</li>
+    <li>保険料変更・特約付帯対応</li>
+    <li>保険会社への変更申請</li>
+  </ul></div>
+  <div id="tr" class="tab-content"><ul class="svc-list">
+    <li>満期案内の作成・送付</li>
+    <li>更改手続き・承認フロー</li>
+    <li>継続確認・督促対応</li>
+    <li>更改書類の整備・送付対応</li>
+    <li>更改バッチ処理（大量件数対応可）</li>
+  </ul></div>
+  <div id="tcs" class="tab-content"><ul class="svc-list">
+    <li>被保険者からの問い合わせ対応（平日9〜18時）</li>
+    <li>保険会社との連絡調整</li>
+    <li>事故受付・初期対応・保険会社取次</li>
+    <li>保険金請求サポート</li>
+    <li>案内文・通知文の作成</li>
+  </ul></div>
+  <div id="tm" class="tab-content"><ul class="svc-list">
+    <li>契約台帳の管理・更新</li>
+    <li>月次処理レポートの作成</li>
+    <li>コンプライアンス対応書類の整備</li>
+    <li>監査ログの保全・提供</li>
+    <li>進捗確認用ダッシュボードによる可視化</li>
+  </ul></div>
+</div></div></div>
+
+<!-- WHY -->
+<div class="why-bg"><div class="sw" id="why"><div class="si">
+  <div class="why-hdr">
+    <div>
+      <p class="eyebrow">なぜ早くて安いのか</p>
+      <h2 class="stitle">速さと品質の理由</h2>
+    </div>
+    <div>
+      <p class="slead">単なる人海戦術の外注ではありません。企業代理店の業務特性に特化した独自の業務設計と処理基盤が、スピードと品質を両立させています。</p>
+    </div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-n">01</div>
+      <div class="why-t">AIが業務処理の主役を担う</div>
+      <p class="why-b">保険業務の手順を独自AI処理基盤に組み込み、データ確認・照合・分類など繰り返し業務はAIが担当。人による作業を最小化しながら、処理速度を大幅に向上させています。</p>
+    </div>
+    <div class="why-card">
+      <div class="why-n">02</div>
+      <div class="why-t">専門チームによる二重確認体制</div>
+      <p class="why-b">システム処理＋保険専門スタッフによる確認の二重構造で精度とスピードを両立。例外案件には必ず人が介在するhuman-in-the-loop体制を維持しています。</p>
+    </div>
+    <div class="why-card">
+      <div class="why-n">03</div>
+      <div class="why-t">企業代理店業務への特化</div>
+      <p class="why-b">汎用BPOではなく、業務パターンが限定的な企業代理店に特化した専用フローを設計。同じリソースで、より多くの業務をより高い精度で処理できます。</p>
+    </div>
+  </div>
+  <!-- AI Flow Diagram (SVG Tree) -->
+  <div class="ai-tree-wrap">
+    <svg viewBox="0 0 760 570" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block" aria-label="AIと人による業務処理フロー">
+      <defs>
+        <marker id="arr-s" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,0 L0,8 L8,4z" fill="#64748b"/>
+        </marker>
+        <marker id="arr-i" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,0 L0,8 L8,4z" fill="#4f46e5"/>
+        </marker>
+        <marker id="arr-e" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,0 L0,8 L8,4z" fill="#475569"/>
+        </marker>
+      </defs>
+
+      <!-- ── Connectors ── -->
+      <line x1="380" y1="72" x2="380" y2="106" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-s)"/>
+      <path d="M310,166 L310,200 L176,200 L176,230" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-s)"/>
+      <path d="M450,166 L450,200 L584,200 L584,230" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr-s)"/>
+      <path d="M176,348 L176,376 L310,376 L310,396" fill="none" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#arr-i)"/>
+      <path d="M584,348 L584,376 L450,376 L450,396" fill="none" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="6,3" marker-end="url(#arr-i)"/>
+      <line x1="380" y1="456" x2="380" y2="488" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-e)"/>
+
+      <!-- ══ Node 1: Customer ══ -->
+      <rect x="248" y="16" width="264" height="56" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+      <!-- envelope icon -->
+      <rect x="293" y="33" width="17" height="12" rx="1.5" fill="none" stroke="#475569" stroke-width="1.2"/>
+      <path d="M294,34 L301.5,41 L309,34" fill="none" stroke="#475569" stroke-width="1"/>
+      <text x="320" y="42" text-anchor="start" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#1e293b">顧客からの問い合わせ</text>
+      <text x="380" y="60" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="#64748b">メール・チャット・フォーム等</text>
+
+      <!-- ══ Node 2: AI ══ -->
+      <rect x="195" y="106" width="370" height="60" rx="4" fill="#1e293b" stroke="#1e293b" stroke-width="1.5"/>
+      <text x="380" y="131" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#ffffff">AIが処理を受け付け・分析</text>
+      <text x="380" y="151" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="rgba(255,255,255,.5)">問い合わせ内容を自動分類し対応方針を判断</text>
+
+      <!-- ══ Node 3a: GW → Multiple Insurance Systems (left) ══ -->
+      <rect x="16" y="230" width="320" height="118" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+
+      <!-- Window 1 (back): TNet 東京海上日動 — yellow -->
+      <g opacity=".8">
+        <rect x="26" y="236" width="138" height="42" rx="2" fill="#fff" stroke="#d4d4d8" stroke-width=".75"/>
+        <rect x="26" y="236" width="138" height="12" rx="2" fill="#d97706"/>
+        <rect x="26" y="246" width="138" height="2" fill="#d97706"/>
+        <text x="95" y="245" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="7" font-weight="600" fill="#fff">TNet  東京海上日動</text>
+        <rect x="30" y="253" width="52" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="88" y="253" width="36" height="4" rx="1" fill="#fde68a"/>
+        <line x1="26" y1="261" x2="164" y2="261" stroke="#e5e7eb" stroke-width=".5"/>
+        <rect x="30" y="264" width="40" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="88" y="264" width="48" height="4" rx="1" fill="#e5e7eb"/>
+      </g>
+
+      <!-- Window 2 (middle): Aflac — blue -->
+      <g opacity=".88">
+        <rect x="78" y="249" width="138" height="42" rx="2" fill="#fff" stroke="#d4d4d8" stroke-width=".75"/>
+        <rect x="78" y="249" width="138" height="12" rx="2" fill="#2563eb"/>
+        <rect x="78" y="259" width="138" height="2" fill="#2563eb"/>
+        <text x="147" y="258" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="7" font-weight="600" fill="#fff">Aflac  代理店ポータル</text>
+        <rect x="82" y="266" width="44" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="132" y="266" width="54" height="4" rx="1" fill="#bfdbfe"/>
+        <line x1="78" y1="274" x2="216" y2="274" stroke="#e5e7eb" stroke-width=".5"/>
+        <rect x="82" y="277" width="56" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="132" y="277" width="38" height="4" rx="1" fill="#e5e7eb"/>
+      </g>
+
+      <!-- Window 3 (front): SJ-NET 損保ジャパン — teal -->
+      <g>
+        <rect x="130" y="262" width="138" height="42" rx="2" fill="#fff" stroke="#d4d4d8" stroke-width=".75"/>
+        <rect x="130" y="262" width="138" height="12" rx="2" fill="#0f766e"/>
+        <rect x="130" y="272" width="138" height="2" fill="#0f766e"/>
+        <text x="199" y="271" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="7" font-weight="600" fill="#fff">SJ-NET  損保ジャパン</text>
+        <rect x="134" y="279" width="48" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="188" y="279" width="42" height="4" rx="1" fill="#ccfbf1"/>
+        <line x1="130" y1="287" x2="268" y2="287" stroke="#e5e7eb" stroke-width=".5"/>
+        <rect x="134" y="290" width="38" height="4" rx="1" fill="#e5e7eb"/>
+        <rect x="188" y="290" width="50" height="4" rx="1" fill="#e5e7eb"/>
+      </g>
+
+      <!-- "…他" indicator -->
+      <text x="296" y="314" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="9" fill="#94a3b8">…他多数</text>
+
+      <!-- label -->
+      <text x="176" y="338" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="10" font-weight="600" fill="#334155">各社システムで契約・商品情報を照合</text>
+
+      <!-- ══ Node 3b: Self-contained (right) ══ -->
+      <rect x="424" y="230" width="320" height="118" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+      <!-- mini document mockup -->
+      <rect x="560" y="244" width="62" height="78" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <!-- doc header line -->
+      <rect x="566" y="252" width="40" height="5" rx="1" fill="#94a3b8"/>
+      <!-- doc body lines -->
+      <rect x="566" y="261" width="50" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="566" y="269" width="36" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="566" y="277" width="46" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="566" y="285" width="28" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="566" y="293" width="42" height="4" rx="1" fill="#e2e8f0"/>
+      <!-- AI badge on doc -->
+      <rect x="566" y="304" width="24" height="12" rx="2" fill="#4f46e5"/>
+      <text x="578" y="313" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="7" font-weight="700" fill="#ffffff">AI</text>
+      <!-- text labels -->
+      <text x="500" y="264" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="700" fill="#1e293b">自己完結的に処理</text>
+      <text x="500" y="286" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="#475569">AIが回答案・</text>
+      <text x="500" y="302" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="#475569">対応手順を自動作成</text>
+
+      <!-- ══ Node 4: Human in the Loop ══ -->
+      <rect x="195" y="396" width="370" height="60" rx="4" fill="#312e81" stroke="#312e81" stroke-width="2"/>
+      <text x="380" y="420" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#ffffff">担当者が確認・承認</text>
+      <text x="380" y="440" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="600" fill="rgba(255,255,255,.5)" font-style="italic">Human in the Loop</text>
+
+      <!-- ══ Node 5: Reply ══ -->
+      <rect x="248" y="488" width="264" height="56" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+      <!-- check icon -->
+      <circle cx="335" cy="510" r="8" fill="none" stroke="#059669" stroke-width="1.2"/>
+      <polyline points="331,510 334,513 340,507" fill="none" stroke="#059669" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="352" y="513" text-anchor="start" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#1e293b">顧客に回答</text>
+      <text x="380" y="532" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="#64748b">対応完了・監査ログ保全</text>
+    </svg>
+  </div>
+
+  <div class="tech-note">
+    <p><strong>業務処理基盤について：</strong>弊社の処理基盤は、保険業務の知見を蓄積したAIと専門スタッフを組み合わせた独自プラットフォームです。AIによる自動処理と保険専門スタッフによる品質管理の二重構造により、スピード・精度・コストを同時に実現しています。技術の詳細はご商談の中でご説明いたします。</p>
+  </div>
+</div></div></div>
+
+<!-- AI SERVICE -->
+<div class="ai-svc-bg"><div class="sw" id="ai-service"><div class="si">
+  <div class="ai-svc-hdr">
+    <div>
+      <div class="ai-badge">＋α オプション</div>
+      <h2 class="stitle">AIを、<br>自社の武器にする</h2>
+      <p class="slead">BPOで目前の業務課題を解決しながら、社内でもAI活用を進めたい方へ。貴社専用のAIエージェントを設計・構築・運用サポートします。</p>
+      <p style="margin-top:24px;font-size:15px;color:var(--gray-600);line-height:1.9;max-width:440px">弊社のBPO基盤と同じAI技術を、貴社の業務フローに組み込みます。保険会社システムの情報収集・商品照合・判断補助など、担当者が時間を使っている調査業務をAIが代替します。BPO契約との組み合わせにより、<strong style="color:var(--black)">「外注で解決しながら内製化も進める」</strong>ハイブリッドアプローチが可能です。</p>
+      <div class="ai-note">本サービスは現時点ではエンタープライズプランご契約企業様を対象にご提供しています。詳細は個別にご相談ください。</div>
+      <a href="#contact" class="btn-primary" style="margin-top:28px;display:inline-flex">詳細を相談する →</a>
+    </div>
+    <div>
+      <div class="ai-feat-grid">
+        <div class="ai-feat-card">
+          <div class="ai-feat-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+          <div class="ai-feat-t">貴社専用AIエージェントの設計・構築</div>
+          <p class="ai-feat-b">業務フローに合わせたAIエージェントをゼロから設計。導入後の運用サポートまで一貫して対応します。</p>
+        </div>
+        <div class="ai-feat-card">
+          <div class="ai-feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+          <div class="ai-feat-t">保険会社システムとの情報連携</div>
+          <p class="ai-feat-b">保険会社システムへのアクセスを活用し、商品情報・契約情報の自動取得・照合を実現します。</p>
+        </div>
+        <div class="ai-feat-card">
+          <div class="ai-feat-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <div class="ai-feat-t">担当者の調査・比較業務を自動化</div>
+          <p class="ai-feat-b">各社商品内容の確認・照合・比較など、時間のかかる調査業務をAIが自律的に処理します。</p>
+        </div>
+        <div class="ai-feat-card">
+          <div class="ai-feat-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+          <div class="ai-feat-t">貴社業務フローへのカスタマイズ</div>
+          <p class="ai-feat-b">既存の業務手順・システム環境に合わせてカスタマイズ。担当者の操作負荷を最小化します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></div></div>
+
+<!-- JOINSURE CALLOUT -->
+<div class="sw" style="padding-top:0;padding-bottom:0">
+  <div class="si">
+    <div class="joinsure-callout">
+      <div class="joinsure-callout-left">
+        <img src="logos/joinsure-logo.svg" alt="joinsure" style="height:28px;width:auto;display:block;margin-bottom:12px">
+        <p class="joinsure-callout-desc">自社担当者が直接使う保険業務システムをお探しの方へ。申込・契約管理・請求をクラウドで一元化するSaaS型保険システムです。東京海上日動・関西電力等での導入実績があります。</p>
+      </div>
+      <a href="https://justincase-tech.com/joinsure" class="joinsure-callout-btn" target="_blank" rel="noopener">joinsureを見る →</a>
+    </div>
+  </div>
+</div>
+
+<!-- SECURITY -->
+<div class="sec-bg"><div class="sw" id="security"><div class="si">
+  <div class="sec-hdr">
+    <div>
+      <p class="eyebrow">セキュリティ</p>
+      <h2 class="stitle">金融機関基準の<br>セキュリティで<br>大切な情報を守ります</h2>
+    </div>
+    <div>
+      <p class="slead">企業代理店の業務には、顧客の個人情報・健康情報が含まれます。弊社は保険・金融業界の厳格な基準に準拠した情報管理体制を整備しています。</p>
+    </div>
+  </div>
+  <div class="sec-grid">
+    <div class="sec-card">
+      <div class="sec-ci"><svg class="sec-svg" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+      <div class="sec-t">情報セキュリティ管理体制</div>
+      <p class="sec-b">ISMS（ISO27001）認証取得。保険・金融業界の厳格な基準に準拠した情報管理体制のもとで業務を受託しています。</p>
+    </div>
+    <div class="sec-card">
+      <div class="sec-ci"><svg class="sec-svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="sec-t">アクセス権限の徹底管理</div>
+      <p class="sec-b">お客様のデータは担当チームのみがアクセス可能。権限管理・ログ記録により、不正アクセスを防止します。</p>
+    </div>
+    <div class="sec-card">
+      <div class="sec-ci"><svg class="sec-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+      <div class="sec-t">法的な契約体制の整備</div>
+      <p class="sec-b">業務委託前に適切な契約書を締結し、法的に守られた環境で業務を受託します。契約書のひな型はご要望に応じて提供します。</p>
+    </div>
+    <div class="sec-card">
+      <div class="sec-ci"><svg class="sec-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+      <div class="sec-t">定期的な内部監査</div>
+      <p class="sec-b">第三者機関による定期監査を実施。安全性・品質を継続的に維持・改善しており、監査レポートをご提供可能です。</p>
+    </div>
+  </div>
+</div></div></div>
+
+<!-- CLIENTS -->
+<div class="sw" id="clients"><div class="si">
+  <p class="eyebrow" style="margin-bottom:32px">取引先・導入実績</p>
+  <div class="logo-strip">
+    <img src="logos/tokiomarine.png" alt="東京海上日動">
+    <img src="logos/tx-sst.png" alt="TX少額短期保険">
+    <img src="logos/aioinissay.png" alt="あいおいニッセイ同和損保">
+    <img src="logos/kansai-denryoku.png" alt="関西電力">
+    <img src="logos/hokuden.png" alt="ほくでん">
+    <img src="logos/chubu-denryoku.png" alt="中部電力ミライズコネクト">
+    <img src="logos/ponta.png" alt="Ponta">
+    <img src="logos/ucs.png" alt="UCS">
+    <img src="logos/view.png" alt="ビューカード">
+    <img src="logos/jfr.png" alt="JFRカード">
+    <img src="logos/jal.png" alt="JAL">
+    <img src="logos/aqua-sst.png" alt="アクア少額短期保険">
+    <img src="logos/orico.png" alt="Orico">
+    <img src="logos/aeon-sst.png" alt="イオン少額短期保険">
+    <img src="logos/sony-sst.jpg" alt="ソニー少額短期保険">
+    <img src="logos/au-sst.png" alt="au少額短期保険">
+    <img src="logos/jai.png" alt="ジェイアイ傷害火災保険">
+    <img src="logos/aeon-insurance.png" alt="イオン保険サービス">
+    <img src="logos/prism-sst.png" alt="プリズム少額短期保険">
+    <div class="logo-note">※ 上記はjustInCaseTechnologiesの保険システム「joinsure」等を中心とした取引先です。</div>
+  </div>
+</div></div>
+
+<!-- PRICE -->
+<div class="price-bg"><div class="sw" id="price"><div class="si">
+  <div class="price-hdr">
+    <div>
+      <p class="eyebrow">料金</p>
+      <h2 class="stitle">まずはBPOから。<br>必要に応じてAIも。</h2>
+    </div>
+    <div>
+      <p class="slead">BPOサービスは月額固定制。初期費用不要で、業務量に合わせてプランをご提案します。AIエージェント構築はエンタープライズプランとの組み合わせで別途ご相談ください。</p>
+    </div>
+  </div>
+  <div class="price-grid">
+    <div class="pcard">
+      <div class="ptier">Standard</div>
+      <div class="pname">スタンダード</div>
+      <div class="pvol">月間処理 300件程度まで</div>
+      <div class="pamount">月額 200,000円〜<small style="font-size:13px;font-weight:400;color:var(--gray-400)">（税別）</small></div>
+      <div class="punit">初期費用 無料 / 最低契約 3ヶ月〜</div>
+      <ul class="pfeats">
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>全業務カテゴリ対応</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>翌営業日処理</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>進捗確認ダッシュボード</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>月次レポート提供</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>専任担当者アサイン</li>
+      </ul>
+    </div>
+    <div class="pcard">
+      <div class="ptier">Enterprise</div>
+      <div class="pname">エンタープライズ</div>
+      <div class="pvol">月間処理 500件以上・カスタム</div>
+      <div class="pamount">個別にご提案</div>
+      <div class="punit">SLA保証・要件に応じてご提案</div>
+      <ul class="pfeats">
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>スタンダード全機能</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>緊急対応枠 + 優先サポート</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>SLA保証</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>専用チームアサイン</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>業務設計コンサルティング込み</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>監査レポート提供</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>顧客問い合わせ対応（平日9〜18時）</li>
+      </ul>
+    </div>
+    <div class="pcard">
+      <div class="ptier">AI Agent</div>
+      <div class="pname">AIエージェント構築</div>
+      <div class="pvol">エンタープライズご契約企業向け</div>
+      <div class="pamount">個別見積もり</div>
+      <div class="punit">初期費用＋月額運用費</div>
+      <ul class="pfeats">
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>貴社専用AIエージェント設計・構築</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>保険業務特化の学習済みモデル</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>共同GW連携オプション</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>運用サポート・継続チューニング</li>
+        <li><svg class="pchk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>BPO基盤との統合運用</li>
+      </ul>
+    </div>
+  </div>
+  <div class="price-cta">
+    <div>
+      <div class="price-cta-ttl">まずは無料業務診断から</div>
+      <p class="price-cta-desc">業務内容・処理件数・対応範囲をヒアリングした上で、最適なプランと概算費用をご提示します。ご相談いただいた段階での費用発生はありません。</p>
+    </div>
+    <a href="#contact" class="price-cta-btn">無料診断を申し込む →</a>
+  </div>
+</div></div></div>
+
+<!-- FAQ -->
+<div class="sw" id="faq"><div class="si">
+  <p class="eyebrow">よくある質問</p>
+  <h2 class="stitle">FAQ</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">今の業務をそのまま移管できますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。まず現状の業務フローをヒアリングし、御社の業務に合わせた受託プランを設計します。移行期間中は並行運用も可能です。標準的な業務であれば、契約後2〜4週間で受託開始が可能です。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">顧客の個人情報は安全ですか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。ISMS（ISO27001）認証を取得しており、金融・保険業界の厳格な基準に準拠した情報管理体制を整備しています。アクセス権限の管理・ログ記録も徹底しています。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">小規模な企業代理店でも対応できますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。月100件以下の小規模代理店様からご利用いただけます。まずは無料業務診断で現状をヒアリングし、最適なプランをご提案します。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">使っているAMS（代理店管理システム）に制限はありますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">主要なAMSには対応済みです。現在ご利用のシステムをヒアリングした上で、最適な連携方法をご提案します。詳細はお問い合わせください。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">担当者が退職した場合でも継続できますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。弊社チームがそのまま継続対応します。業務知識の属人化がないことがこのサービスの大きなメリットです。御社担当者が変わってもサービス品質は維持されます。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">繁忙期（更改期など）でも対応できますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。繁忙期に合わせて処理体制をスケールアップします。更改バッチの大量処理にも対応しており、業務量の変動に柔軟に対応できます。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">joinsureとの組み合わせは可能ですか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">はい。SaaS型保険システム「joinsure」を御社で導入していただきつつ、業務処理は弊社チームが担うハイブリッド型の利用も可能です。詳細はご商談でご相談ください。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">AIエージェント構築サービスとBPOの違いは何ですか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">BPOは弊社チームが業務を代行するサービスです。AIエージェント構築は、貴社の担当者が使うためのAIツールを貴社環境に構築するサービスです。「今すぐ業務負荷を減らしたい」場合はBPO、「中長期的に社内のAI活用基盤を作りたい」場合はAI構築、両方を組み合わせることも可能です。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">AIエージェント構築サービスだけの契約もできますか？<span class="faq-icon">+</span></button>
+      <div class="faq-a">現時点ではエンタープライズプランのBPO契約と組み合わせたご提供を基本としています。AIエージェント単体でのご相談は個別にお問い合わせください。</div>
+    </div>
+  </div>
+</div></div>
+
+<!-- FINAL CTA -->
+<div class="final-wrap" id="contact">
+  <h2 class="stitle">企業代理店のDX・業務改善、<br>まずはご相談ください。</h2>
+  <p class="final-lead">業務診断は無料です。現状の業務内容をヒアリングした上で、対応できる業務と概算費用をご提示します。ご相談いただいた段階での費用発生はありません。</p>
+  <div class="final-actions">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSec7Bv4LxvjE4vW4S7I2MMoXrIwIu0jSW1pJ9SLJkzmgrfGig/viewform" class="btn-white">無料で業務診断を申し込む →</a>
+  </div>
+  <div class="final-reassure">
+    <span class="ri"><svg class="ri-chk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>相談後の無理な営業はしません</span>
+    <span class="ri"><svg class="ri-chk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>ヒアリングは最短30分</span>
+    <span class="ri"><svg class="ri-chk" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>お見積りまで最短3営業日</span>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer><div class="fi">
+  <div class="ft">
+    <div>
+      <div class="fb-name">justInCaseTechnologies</div>
+      <p class="fb-desc">日本のInsurTech業界をリードするカンパニー。保険業務に関する豊富な知見をベースに、SaaS型保険システム「joinsure」と企業代理店向け業務サポートサービスを提供しています。</p>
+    </div>
+    <div>
+      <div class="fc-ttl">サービス</div>
+      <ul class="fl">
+        <li><a href="https://justincase-tech.com/joinsure">SaaS型保険システム joinsure</a></li>
+        <li><a href="https://justincase-tech.com/consulting">少短設立Navi</a></li>
+        <li><a href="#">企業代理店向け業務サポート（BPO）</a></li>
+        <li><a href="#ai-service">AIエージェント構築サービス</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="fc-ttl">会社情報</div>
+      <ul class="fl">
+        <li><a href="https://justincase-tech.com/company">会社情報</a></li>
+        <li><a href="https://justincase-tech.com/press/news">ニュース</a></li>
+        <li><a href="https://justincase-tech.com/press/blog">ブログ</a></li>
+        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSec7Bv4LxvjE4vW4S7I2MMoXrIwIu0jSW1pJ9SLJkzmgrfGig/viewform">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fb-btm">
+    <div class="fb-copy">© 2026 justInCaseTechnologies Inc. All rights reserved.</div>
+    <div class="fb-legal">
+      <a href="https://document.justincase-tech.com/privacy_policy_20241126.pdf">プライバシーポリシー</a>
+      <a href="https://document.justincase-tech.com/security_policy_20230414.pdf">情報セキュリティ方針</a>
+    </div>
+  </div>
+</div></footer>
+
+<script>
+function switchTab(btn,tabId){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(tabId).classList.add('active');
+}
+function toggleFaq(btn){
+  const a=btn.nextElementSibling,open=btn.classList.contains('open');
+  document.querySelectorAll('.faq-q.open').forEach(q=>{q.classList.remove('open');q.nextElementSibling.classList.remove('open')});
+  if(!open){btn.classList.add('open');a.classList.add('open')}
+}
+</script>
+</body>
 </html>
